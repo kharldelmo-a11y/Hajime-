@@ -1,0 +1,10 @@
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.5
+joblib>=1.4
+streamlit>=1.38
+streamlit-authenticator>=0.4.2
+matplotlib>=3.9
+seaborn>=0.13
+notebook>=7.0
+ipykernel>=6.0

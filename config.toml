@@ -1,0 +1,13 @@
+[theme]
+base = "dark"
+primaryColor = "#0B806C"
+backgroundColor = "#0B1220"
+secondaryBackgroundColor = "#131F33"
+textColor = "#F3F6FB"
+borderColor = "#27374F"
+font = "sans-serif"
+baseRadius = "large"
+showWidgetBorder = true
+
+[server]
+enableStaticServing = true
